@@ -17,6 +17,12 @@ A full-stack coffee ordering web app built with React and Spring Boot.
 ### Our Story
 ![Our Story](screenshots/story.png)
 
+### Checkout
+![Checkout](screenshots/checkout.png)
+
+### Order Confirmation
+![Order Confirmation](screenshots/confirmation.png)
+
 ## Features
 
 - Coffee menu with search and category filters
