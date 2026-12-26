@@ -10,7 +10,7 @@ public class WebConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
-                .allowedOrigins(
+                .allowedOriginPatterns(
                     "https://extraordinary-appreciation-production-c432.up.railway.app",
                     "http://localhost:5173",
                     "http://localhost:3000"

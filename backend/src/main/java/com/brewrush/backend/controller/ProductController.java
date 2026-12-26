@@ -19,7 +19,7 @@ import com.brewrush.backend.repository.ProductRepository;
 
 @RestController
 @RequestMapping("/api/products")
-@CrossOrigin(origins = "*") // Allows any origin to resolve the CORS Error
+@CrossOrigin(originPatterns = "*") // Allows any origin to resolve the CORS Error
 public class ProductController {
 
     @Autowired

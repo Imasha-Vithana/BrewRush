@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = "*") // Allows any origin to resolve the CORS Error
+@CrossOrigin(originPatterns = "*") // Allows any origin to resolve the CORS Error
 public class TestController {
 
     @Autowired

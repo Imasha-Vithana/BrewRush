@@ -30,7 +30,7 @@ public class SecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
-        configuration.setAllowedOrigins(List.of("*")); // ඕනෑම frontend domain එකකට ඉඩ දෙයි
+        configuration.setAllowedOriginPatterns(List.of("*")); // ඕනෑම frontend domain එකකට ඉඩ දෙයි
         configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("*"));
         
