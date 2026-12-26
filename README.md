@@ -1,6 +1,6 @@
-# BrewRush ☕
+# BrewRush 
 
-🚀 **Live Demo:** [brew-rush.vercel.app](https://brew-rush.vercel.app/)
+**Live Demo:** [brew-rush.vercel.app](https://brew-rush.vercel.app/)
 
 A full-stack coffee ordering web app built with React and Spring Boot.
 
