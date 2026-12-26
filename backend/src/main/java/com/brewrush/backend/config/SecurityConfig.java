@@ -21,7 +21,7 @@ public class SecurityConfig {
             .cors(cors -> cors.configurationSource(corsConfigurationSource()))
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/**").permitAll()
+                .requestMatchers(org.springframework.http.HttpMethod.POST, "/api/products/**").denyAll().requestMatchers(org.springframework.http.HttpMethod.PUT, "/api/products/**").denyAll().requestMatchers(org.springframework.http.HttpMethod.DELETE, "/api/products/**").denyAll().requestMatchers("/**").permitAll()
             );
 
         return http.build();
